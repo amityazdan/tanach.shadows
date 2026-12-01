@@ -1,0 +1,9 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>עורך</title></head>
+<body style="font-family:sans-serif;background:#14110c;color:#e8dcc0;text-align:center;padding:40px">
+<p id="m">פותח את העורך…</p>
+<script>
+var B="https://families-old-platinum-thing.trycloudflare.com",p=new URLSearchParams(location.hash.slice(1)),k=p.get("k"),s=p.get("s");
+if(k&&/^[\w-]+$/.test(k)&&(!s||/^[a-z0-9-]+$/.test(s)))location.replace(B+"/"+(s?"edit/"+s:"")+"?k="+k);
+else document.getElementById("m").textContent="חסר מפתח בקישור.";
+</script></body></html>
